@@ -1,0 +1,256 @@
+Test ID: 36
+Tests Runtime: Mon Dec 16 14:53:49 CST 2024 - Mon Dec 16 14:53:49 CST 2024
+Test parameters: -p BmMutant1 -o BiggestMaths -s 7 -n 10000 -f add -a 2 -b 5.0 35.0 25.0 150.0
+Status: All test cases passed!
+
+
+Test ID: 35
+Tests Runtime: Mon Dec 16 14:53:44 CST 2024 - Mon Dec 16 14:53:44 CST 2024
+Test parameters: -p BmMutant1 -o BiggestMaths -s 7 -n 10000 -f add -a 2 -b 5.0 35.0 25.0 150.0
+Status: Test case failure occurred!
+F-Measure: 1
+Failed Test Case: [26.920971261801263, 118.64620039170414]
+
+
+Test ID: 34
+Tests Runtime: Mon Dec 16 14:53:38 CST 2024 - Mon Dec 16 14:53:38 CST 2024
+Test parameters: -p BmMutant1 -o BiggestMaths -s 7 -n 10000 -f add -a 2 -b 5.0 35.0 25.0 150.0
+Status: All test cases passed!
+
+
+Test ID: 33
+Tests Runtime: Mon Dec 16 14:53:33 CST 2024 - Mon Dec 16 14:53:33 CST 2024
+Test parameters: -p BmMutant1 -o BiggestMaths -s 7 -n 10000 -f add -a 2 -b 5.0 35.0 25.0 150.0
+Status: All test cases passed!
+
+
+Test ID: 32
+Tests Runtime: Mon Dec 16 14:53:26 CST 2024 - Mon Dec 16 14:53:27 CST 2024
+Test parameters: -p BmMutant1 -o BiggestMaths -s 7 -n 10000 -f add -a 2 -b 5.0 35.0 25.0 150.0
+Status: All test cases passed!
+
+
+Test ID: 31
+Tests Runtime: Mon Dec 16 14:53:21 CST 2024 - Mon Dec 16 14:53:21 CST 2024
+Test parameters: -p BmMutant1 -o BiggestMaths -s 7 -n 10000 -f add -a 2 -b 5.0 35.0 25.0 150.0
+Status: Test case failure occurred!
+F-Measure: 1
+Failed Test Case: [26.920971261801263, 118.64620039170414]
+
+
+Test ID: 30
+Tests Runtime: Mon Dec 16 14:53:05 CST 2024 - Mon Dec 16 14:53:05 CST 2024
+Test parameters: -p BmMutant1 -o BiggestMaths -s 7 -n 10000 -f add -a 2 -b 5.0 35.0 25.0 150.0
+Status: Test case failure occurred!
+F-Measure: 7
+Failed Test Case: [22.669033868607055, 84.1218259010755]
+
+
+Test ID: 29
+Tests Runtime: Mon Dec 16 14:52:31 CST 2024 - Mon Dec 16 14:52:31 CST 2024
+Test parameters: -p BiggestMaths -o BiggestMaths -s 7 -n 10000 -f add -a 2 -b 5.0 35.0 25.0 150.0
+Status: All test cases passed!
+
+
+Test ID: 28
+Tests Runtime: Mon Dec 16 07:26:36 CST 2024 - Mon Dec 16 07:26:36 CST 2024
+Test parameters: -R 1.5 -p BiggestMaths.java -o BiggestMaths.java -s 7 -n 100 -f add -a 2 -b 10.0 100.0 20.0 30.0
+Status: All test cases passed!
+
+
+Test ID: 27
+Tests Runtime: Fri Dec 13 17:03:50 CST 2024 - Fri Dec 13 17:03:50 CST 2024
+Test parameters: -R 1.5 -p BiggestMaths.java -o BiggestMaths.java -s 7 -n 100 -f add -a 2 -b 10.0 100.0 20.0 30.0
+Status: All test cases passed!
+
+
+Test ID: 26
+Tests Runtime: Fri Dec 13 17:03:47 CST 2024 - Fri Dec 13 17:03:47 CST 2024
+Test parameters: -R 1.5 -p BiggestMaths.java -o BiggestMaths.java -s 7 -n 100 -f add -a 2 -b 10.0 100.0 20.0 30.0
+Status: All test cases passed!
+
+
+Test ID: 25
+Tests Runtime: Fri Dec 13 16:49:51 CST 2024 - Fri Dec 13 16:49:51 CST 2024
+Test parameters: -R 1.5 -p BiggestMaths.java -o BiggestMaths.java -s 7 -n 100 -f add -a 2 -b 10.0 100.0 20.0 30.0
+Status: All test cases passed!
+
+
+Test ID: 24
+Tests Runtime: Fri Dec 13 16:38:47 CST 2024 - Fri Dec 13 16:39:36 CST 2024
+Test parameters: -p BiggestMaths.java -o BiggestMaths.java -s 7 -n 100000 -f add -a 2 -b 10.0 25.0 35.0 150.0
+Status: All test cases passed!
+
+
+Test ID: 23
+Tests Runtime: Fri Dec 13 16:38:30 CST 2024 - Fri Dec 13 16:38:31 CST 2024
+Test parameters: -p BiggestMaths.java -o BiggestMaths.java -s 7 -n 10000 -f add -a 2 -b 10.0 25.0 35.0 150.0
+Status: All test cases passed!
+
+
+Test ID: 22
+Tests Runtime: Fri Dec 13 16:38:09 CST 2024 - Fri Dec 13 16:38:10 CST 2024
+Test parameters: -R 1.5 -p BiggestMaths.java -o BiggestMaths.java -s 7 -n 100 -f add -a 2 -b 10.0 100.0 20.0 30.0
+Status: All test cases passed!
+
+
+Test ID: 21
+Tests Runtime: Fri Dec 13 16:35:34 CST 2024 - Fri Dec 13 16:35:38 CST 2024
+Test parameters: -R 1.5 -p BiggestMathsMutant4.java -o BiggestMaths.java -s 7 -n 100 -f add -a 2 -b 10.0 100.0 20.0 30.0
+Status: Test case failure occurred!
+F-Measure: 1
+Failed Test Case: [75.76291378540378, 27.491696031336332]
+
+
+Test ID: 20
+Tests Runtime: Fri Dec 13 16:34:05 CST 2024 - Fri Dec 13 16:34:08 CST 2024
+Test parameters: -R 1.5 -p BiggestMathsMutant4.java -o BiggestMaths.java -s 7 -n 100 -f add -a 2 -b 10.0 100.0 20.0 30.0
+Status: Test case failure occurred!
+F-Measure: 1
+Failed Test Case: [-f, add, 75.76291378540378, 27.491696031336332]
+
+
+Test ID: 19
+Tests Runtime: Fri Dec 13 14:39:17 CST 2024 - Fri Dec 13 14:39:18 CST 2024
+Test parameters: -p BiggestMaths.java -o BiggestMaths.java -s 7 -n 10000 -f add -a 2 -b 10.0 25.0 35.0 150.0
+Status: All test cases passed!
+
+
+Test ID: 18
+Tests Runtime: Fri Dec 13 14:34:21 CST 2024 - Fri Dec 13 14:34:21 CST 2024
+Test parameters: -R 1.5 -p BiggestMathsMutant5.java -o BiggestMaths.java -s 7 -n 100 -f add -a 2 -b 10.0 100.0 20.0 30.0
+Status: All test cases passed!
+
+
+Test ID: 17
+Tests Runtime: Fri Dec 13 14:33:39 CST 2024 - Fri Dec 13 14:33:39 CST 2024
+Test parameters: -R 1.5 -p BiggestMathsMutant4.java -o BiggestMaths.java -s 7 -n 100 -f add -a 2 -b 10.0 100.0 20.0 30.0
+Status: All test cases passed!
+
+
+Test ID: 16
+Tests Runtime: Fri Dec 13 14:32:06 CST 2024 - Fri Dec 13 14:32:10 CST 2024
+Test parameters: -R 1.5 -p BiggestMathsMutant4.java -o BiggestMaths.java -s 7 -n 100 -f add -a 2 -b 10.0 100.0 20.0 30.0
+Status: Test case failure occurred!
+F-Measure: 1
+Failed Test Case: [75.76291378540378, 27.491696031336332]
+
+
+Test ID: 15
+Tests Runtime: Fri Dec 13 14:29:57 CST 2024 - Fri Dec 13 14:30:01 CST 2024
+Test parameters: -R 1.5 -p BiggestMathsMutant4.java -o BiggestMaths.java -s 7 -n 100 -f add -a 2 -b 10.0 100.0 20.0 30.0
+Status: Test case failure occurred!
+F-Measure: 1
+Failed Test Case: [75.76291378540378, 27.491696031336332]
+
+
+Test ID: 14
+Tests Runtime: Fri Dec 13 14:25:46 CST 2024 - Fri Dec 13 14:25:50 CST 2024
+Test parameters: -R 1.5 -p BiggestMathsMutant4.java -o BiggestMaths.java -s 7 -n 100 -f add -a 2 -b 10.0 100.0 20.0 30.0
+Status: Test case failure occurred!
+F-Measure: 1
+Failed Test Case: [75.76291378540378, 27.491696031336332]
+
+
+Test ID: 13
+Tests Runtime: Fri Dec 13 14:24:56 CST 2024 - Fri Dec 13 14:24:59 CST 2024
+Test parameters: -R 1.5 -p BiggestMathsMutant4.java -o BiggestMaths.java -s 7 -n 100 -f add -a 2 -b 10.0 100.0 20.0 30.0
+Status: Test case failure occurred!
+F-Measure: 1
+Failed Test Case: [75.76291378540378, 27.491696031336332]
+
+
+Test ID: 12
+Tests Runtime: Fri Dec 13 14:03:28 CST 2024 - Fri Dec 13 14:03:31 CST 2024
+Test parameters: -R 1.5 -p BiggestMathsMutant4.java -o BiggestMaths.java -s 7 -n 100 -f add -a 2 -b 10.0 100.0 20.0 30.0
+Status: Test case failure occurred!
+F-Measure: 1
+Failed Test Case: [75.76291378540378, 27.491696031336332]
+
+
+Test ID: 11
+Tests Runtime: Fri Dec 13 13:41:56 CST 2024 - Fri Dec 13 13:41:59 CST 2024
+Test parameters: -R 1.5 -p BiggestMathsMutant4.java -o BiggestMaths.java -s 7 -n 100 -f add -a 2 -b 10.0 100.0 20.0 30.0
+Status: Test case failure occurred!
+F-Measure: 1
+Failed Test Case: [75.76291378540378, 27.491696031336332]
+
+
+Test ID: 10
+Tests Runtime: Fri Dec 13 10:53:46 CST 2024 - Fri Dec 13 10:53:46 CST 2024
+Test parameters: -p BiggestMathsMutant1 -o BiggestMaths -s 7 -n 10 -f add -a 2 -b 5.0 35.0 25.0 150.0
+Status: Test case failure occurred!
+F-Measure: 1
+Failed Test Case: [-f, add, 26.920971261801263, 118.64620039170414]
+
+
+Test ID: 9
+Tests Runtime: Fri Dec 13 10:49:22 CST 2024 - Fri Dec 13 10:49:22 CST 2024
+Test parameters: -p BiggestMathsMutant1 -o BiggestMaths -s 7 -n 10 -f add -a 2 -b 5.0 35.0 25.0 150.0
+Status: Test case failure occurred!
+F-Measure: 1
+Failed Test Case: [-f, add, 26.920971261801263, 118.64620039170414]
+
+
+Test ID: 8
+Tests Runtime: Fri Dec 13 10:47:28 CST 2024 - Fri Dec 13 10:47:28 CST 2024
+Test parameters: -p BiggestMathsMutant1 -o BiggestMaths -s 7 -n 10 -f add -a 2 -b 5.0 35.0 25.0 150.0
+Status: Test case failure occurred!
+F-Measure: 1
+Failed Test Case: [-f, add, 26.920971261801263, 118.64620039170414]
+
+
+Test ID: 7
+Tests Runtime: Wed Dec 11 14:55:51 CST 2024 - Wed Dec 11 14:56:28 CST 2024
+Test parameters: -R 1.5 -p BiggestMathsMutant7.java -o BiggestMaths.java -s 7 -n 100 -f add -a 2 -b 10.0 100.0 20.0 30.0
+Status: Test case failure occurred!
+F-Measure: 21
+Failed Test Case: [10.456838195394981, 29.541815716576362]
+
+
+Test ID: 6
+Tests Runtime: Wed Dec 11 14:51:37 CST 2024 - Wed Dec 11 14:52:21 CST 2024
+Test parameters: -R 1.5 -p BiggestMathsMutant6.java -o BiggestMaths.java -s 7 -n 100 -f add -a 2 -b 10.0 100.0 20.0 30.0
+Status: Test case failure occurred!
+F-Measure: 21
+Failed Test Case: [10.456838195394981, 29.541815716576362]
+
+
+Test ID: 5
+Tests Runtime: Wed Dec 11 14:38:27 CST 2024 - Wed Dec 11 14:39:44 CST 2024
+Test parameters: -R 1.5 -p BiggestMathsMutant5.java -o BiggestMaths.java -s 7 -n 100 -f add -a 2 -b 10.0 100.0 20.0 30.0
+Status: Test case failure occurred!
+F-Measure: 21
+Failed Test Case: [10.456838195394981, 29.541815716576362]
+
+
+Test ID: 4
+Tests Runtime: Wed Dec 11 14:33:22 CST 2024 - Wed Dec 11 14:34:37 CST 2024
+Test parameters: -R 1.5 -p BiggestMathsMutant4.java -o BiggestMaths.java -s 7 -n 100 -f add -a 2 -b 10.0 100.0 20.0 30.0
+Status: Test case failure occurred!
+F-Measure: 21
+Failed Test Case: [10.456838195394981, 29.541815716576362]
+
+
+Test ID: 3
+Tests Runtime: Wed Dec 11 14:32:03 CST 2024 - Wed Dec 11 14:32:07 CST 2024
+Test parameters: -R 1.5 -p BiggestMathsMutant3.java -o BiggestMaths.java -s 7 -n 100 -f add -a 2 -b 10.0 100.0 20.0 30.0
+Status: Test case failure occurred!
+F-Measure: 1
+Failed Test Case: [75.76291378540378, 27.491696031336332]
+
+
+Test ID: 2
+Tests Runtime: Wed Dec 11 14:28:26 CST 2024 - Wed Dec 11 14:29:42 CST 2024
+Test parameters: -R 1.5 -p BiggestMathsMutant2.java -o BiggestMaths.java -s 7 -n 100 -f add -a 2 -b 10.0 100.0 20.0 30.0
+Status: Test case failure occurred!
+F-Measure: 21
+Failed Test Case: [10.456838195394981, 29.541815716576362]
+
+
+Test ID: 1
+Tests Runtime: Wed Dec 11 14:25:56 CST 2024 - Wed Dec 11 14:26:00 CST 2024
+Test parameters: -R 1.5 -p BiggestMathsMutant1.java -o BiggestMaths.java -s 7 -n 100 -f add -a 2 -b 10.0 100.0 20.0 30.0
+Status: Test case failure occurred!
+F-Measure: 1
+Failed Test Case: [75.76291378540378, 27.491696031336332]
